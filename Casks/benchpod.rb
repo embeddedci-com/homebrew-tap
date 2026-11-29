@@ -8,25 +8,25 @@ cask "benchpod" do
     end
   end
 
-  version "0.10.9"
+  version "0.10.10"
 
   on_macos do
     on_arm do
-      sha256 "d24b39305bc87ac1d1ad00c6895c08369c07e9cf32bb0d51394d8eb0a36177d9"
+      sha256 "a1f67edb3b3942b268be3a4543fc40b9a8fd7a9774e6618b8ab29a57e90b6fea"
       url "https://github.com/embeddedci-com/benchpod-cli/releases/download/v#{version}/benchpod_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d439f47a9700b9839b974a6043bcd129c0dec68bc8773b1184c730d45b381ac5"
+      sha256 "18c9bfe5e6a2bef898326d4d3b7de7cec1d16309a391434421af1520946ac96e"
       url "https://github.com/embeddedci-com/benchpod-cli/releases/download/v#{version}/benchpod_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "fbb2c66cbe975599e395b56b2ec54bfefbf0af94515004a37746a9d404055814"
+      sha256 "d92cd5d82013db52302556d94f65a0bfeec504e66e87ceced88a45858b57f9d7"
       url "https://github.com/embeddedci-com/benchpod-cli/releases/download/v#{version}/benchpod_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "f8b29154aede85f65629e11fcd1b309ecb3d07dcc9fa6997246a9aca8203ee4b"
+      sha256 "25f008d591f6f5016060e0df6c2a08720f1a3021edb300c009930f77d353375c"
       url "https://github.com/embeddedci-com/benchpod-cli/releases/download/v#{version}/benchpod_Linux_x86_64.tar.gz"
     end
   end
