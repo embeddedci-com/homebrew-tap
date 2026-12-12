@@ -3,9 +3,9 @@
 cask "benchpod-desktop" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.2.15"
-  sha256 arm:   "fd2a039014b0ffd4749fa17ba4e11bac1fd2d54c9e65434608ade8ff2ee3d243",
-         intel: "bb9f5cc284e74da769509a15579cdc32f8b8e98f49b6a0946649db602d426c2c"
+  version "0.2.16"
+  sha256 arm:   "0dbefffb7bf0c8cefc3225d73b69dbfdc6876602e1fedca27c631c10d70a5647",
+         intel: "f33e74981ae7ae48aea6f4ad24eb35e278eb26952941b0adb760e2c2768028e8"
 
   url "https://github.com/embeddedci-com/benchpod-desktop/releases/download/v#{version}/BenchPod.Desktop_#{version}_#{arch}.dmg"
   name "BenchPod Desktop"
