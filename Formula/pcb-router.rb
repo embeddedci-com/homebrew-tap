@@ -2,9 +2,9 @@
 class PcbRouter < Formula
   desc "BGA escapes, buses and FPGA pin swaps for KiCad boards, routed end to end"
   homepage "https://github.com/embeddedci-com/pcb-router"
-  url "https://files.pythonhosted.org/packages/6b/a8/fd95a9321210bd283ea321083101191beec97c1c670f79f38064e3f44e6a/pcb_router-0.1.2.tar.gz"
-  version "0.1.2"
-  sha256 "4d95a644f7ef3c557db5959160b4557be0bc017d5b278b9d17b6a8948c8cca74"
+  url "https://files.pythonhosted.org/packages/af/fb/01f5135d03e26b3eeff7eb2e87d004850427df78a553d99a820131d12b73/pcb_router-0.1.3.tar.gz"
+  version "0.1.3"
+  sha256 "63821922a1945f052bbfdc7f547bc67142bd441054e540aed0d7a0f30500a1a3"
   license "Apache-2.0"
 
   livecheck do
